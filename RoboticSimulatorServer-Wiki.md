@@ -19,7 +19,7 @@ At the startup the _VRepController_-class establishes a connection to the simula
 ### Simulation
 Before using the application, the simulator must be already running. For this, the _roboticArmSimulator.ttt_ file must be opened in V-REP and run. This will make the robotic components start to move and when the mobile device connects then it will be able to move the robotic arm.
 
-## Simulation control
+### Simulation control
 You can tilt your device left or right to rotate the robotic arm. Also tilt it up or down to move the body part up or down, respectively. Additionally, there are two more buttons to move the arm tip up and down, one button to close the robotic hand and one button to open the hand. 
 
 ## Functionality
