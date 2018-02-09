@@ -22,11 +22,11 @@ ToDo
 ## Future Work
 
 ### Simulation Thread
-Until now the status of the simulator is only checked, _VRepController_-class sends a commando to the simulator. So when a status changes and there is no commando send to the simulator, the status wouldn't be checked and sent to the app. So the it would be better, if there is a thread who is periodically checking, if a status has changed.
+Until now the status of the simulator is only checked when _VRepController_-class sends a command to the simulator. So when a status changes and there is no command sent to the simulator, the status wouldn't be checked and sent to the app. So then it would be better, if there is a thread which is periodically checking, if a status has changed.
 
 ### Connection interruption
-The most common connection interruptions are catched, but a few, like example if we deactivate Bluetooth while the server searches for a controller are handled. If the connection to the simulator is closed it would be tried to reopen the connection, but there is no timeout, so the server would try to reconnect with the simulator forever.
+The most common connection interruptions are catched, but a few, like for example if we deactivate Bluetooth while the server searches for a controller, are not handled. If the connection to the simulator is closed it would try to reopen the connection, but there is no timeout, so the server would try to reconnect with the simulator without stop.
 
 ### Gamification
-Until now there is a little bit of gamification, but it would be possible to make out of the project a whole game. One solution would be to set a time limit for grabbing the boxes. 
+Until now there is a small gamification, but it would be possible to make the project a whole game. One solution would be to set a time limit for grabbing the boxes. 
 
