@@ -14,5 +14,16 @@ The _RoboticSimulationServer_-class gets an established Bluetooth-connection fro
 If the Bluetooth-connection closes the server accepts new connections and so it is possible for other controllers to connect with the server.
 
 ## Communication with V-REP
-At the startup the _VRepController_-class establishes a connection to the simulator. Afterwards the class provides a few methods with which it is possible to move parts of the robotic arm and get some status of the simulator, for example the color of an picked up objekt.
+At the startup the _VRepController_-class establishes a connection to the simulator. Afterwards the class provides a few methods with which it is possible to move parts of the robotic arm and get some status of the simulator, for example the color of an picked up object.
+
+## Future Work
+
+### Simulation Thread
+Until now the status of the simulator is only checked, _VRepController_-class sends a commando to the simulator. So when a status changes and there is no commando send to the simulator, the status wouldn't be checked and sent to the app. So the it would be better, if there is a thread who is periodically checking, if a status has changed.
+
+### Connection interruption
+The most common connection interruptions are catched, but a few, like example if we deactivate Bluetooth while the server searches for a controller are handled. If the connection to the simulator is closed it would be tried to reopen the connection, but there is no timeout, so the server would try to reconnect with the simulator forever.
+
+### Gamification
+Until now there is a little bit of gamification, but it would be possible to make out of the project a whole game. One solution would be to set a time limit for grabbing the boxes. 
 
