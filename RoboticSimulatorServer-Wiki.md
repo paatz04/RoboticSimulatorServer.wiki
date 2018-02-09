@@ -17,7 +17,7 @@ If the Bluetooth-connection closes the server accepts new connections and so it 
 At the startup the _VRepController_-class establishes a connection to the simulator. Afterwards the class provides a few methods with which it is possible to move parts of the robotic arm and get some status of the simulator, for example the color of a picked up object.
 
 ### Simulation
-Before using the application, the simulator must be already running. For this, the roboticArmSimulator.ttt file must be opened in V-REP and run. This will make the robotic components start to move and when the mobile device connects then it will be able to move the robotic arm.
+Before using the application, the simulator must be already running. For this, the _roboticArmSimulator.ttt_ file must be opened in V-REP and run. This will make the robotic components start to move and when the mobile device connects then it will be able to move the robotic arm.
 
 ## Future Work
 
