@@ -4,7 +4,7 @@ Welcome to the wiki for the RoboticSimulationServer. This application is needed,
 ### Server
 The server is like a middle ware between the app and the simulation, because it isn't possible to establish a connection between the app and the simulator through Bluetooth. So the Server communicates with the app through a Bluetooth-connection and with the simulator through localhost.
 
-The _RoboticSimulatorServer_-class is the main component in the project. It controls the communication flow and the other components. The class itself doesn't communicate with the app or the simulator. It only gets the received data from the app and the simulator and pass the data on to another component how handles it.
+The _RoboticSimulatorServer_-class is the main component in the project. It controls the communication flow and the other components. The class itself doesn't communicate with the app or the simulator. It only gets the received data from the app and the simulator and pass the data on to another component which will handle it.
 
 The two other component who are communicating with the app and the simulator are the _VRepController_-class and the _ConnectionThread_-class.
 
