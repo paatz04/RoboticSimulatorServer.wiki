@@ -14,7 +14,7 @@ The _RoboticSimulationServer_-class gets an established Bluetooth-connection fro
 If the Bluetooth-connection closes the server accepts new connections and so it is possible for other controllers to connect with the server.
 
 ### Communication with V-REP
-At the startup the _VRepController_-class establishes a connection to the simulator. Afterwards the class provides a few methods with which it is possible to move parts of the robotic arm and get some status of the simulator, for example the color of an picked up object.
+At the startup the _VRepController_-class establishes a connection to the simulator. Afterwards the class provides a few methods with which it is possible to move parts of the robotic arm and get some status of the simulator, for example the color of a picked up object.
 
 ### Simulation
 ToDo
