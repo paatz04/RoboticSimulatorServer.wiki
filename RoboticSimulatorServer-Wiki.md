@@ -9,7 +9,7 @@ The _RoboticSimulatorServer_-class is the main component in the project. It cont
 The two other components that are communicating with the app and the simulator are the _VRepController_-class and the _ConnectionThread_-class.
 
 ### Communication with the App 
-The _RoboticSimulationServer_-class gets an established Bluetooth-connection from the _BluetoothManager_-class as a _ConnectionThread_-class. The _ConnectionThread_-class itself is a thread and so works individually from the server. If it gets a message it passes the message on to the server. The server checks if the message is correct and converts it into a command to move the robotic arm into the simulation. 
+The _RoboticSimulationServer_-class gets an established Bluetooth-connection from the _BluetoothManager_-class as a _ConnectionThread_-class. The _ConnectionThread_-class itself is a thread and so it works independently from the server. If it gets a message it passes the message on to the server. The server checks if the message is correct and converts it into a command to move the robotic arm into the simulation. 
 
 If the Bluetooth-connection closes the server accepts new connections and so it is possible for other controllers to connect with the server.
 
