@@ -19,6 +19,11 @@ At the startup the _VRepController_-class establishes a connection to the simula
 ### Simulation
 Before using the application, the simulator must be already running. For this, the _roboticArmSimulator.ttt_ file must be opened in V-REP and run. This will make the robotic components start to move and when the mobile device connects then it will be able to move the robotic arm.
 
+## Using the application
+The RoboticSimulatorServer consists of two main blocks: server and simulator. For using this server one must first run the V-REP scene as described before. After the V-REP scene is already running, and only after that, then the Java server is started and it will automatically connect to the V-REP simulation.
+
+Once the V-REP simulation and Java server are properly running, then you can start to use the mobile application. Open the app in your Android device, look for the computer running the server and just connect to it. That's it. Now you are able to move the V-REP simulator from the smartphone.
+
 ## Future Work
 
 ### Simulation Thread
